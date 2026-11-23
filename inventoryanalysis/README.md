@@ -79,7 +79,7 @@ Evaluating safety stock requirements across **75%**, **90%**, and **95%** servic
 * **Smallest Safety Stock Requirement:** SKU `58F77D5E` required the lowest safety stock buffer, reflecting tight order consistency and short lead times.
 * **Portfolio Average:** Across all 497 MTS SKUs, the average safety stock requirement is approximately **120 units** using a **normal** distribution, approximately **124 units** using a **negative binomial** distribution, approximately **123 units** using a **hybrid** distribution (normal and negative binomial), and approximately **114 units** using a **non-parametric** distribution.
 
-Parametric models force customer demand into symmetrical bell curves or theoretical count distributions. When actual SKU demand exhibits long tail behavior interspersed with zero-demand periods, standard deviations over-inflate tail risk. The non-parametric empirical quantile method removes theoretical distortion by grounding buffers directly in historical customer order behavior.
+Many inventory SKUs do not follow a normal distribution. Instead, their demand is heavily right-tailed with frequent stretches of zero orders. Using standard deviation on this kind of data exaggerates tail risk, so the non-parametric empirical quantile method sets safety stock buffers directly from historical order behavior without forcing theoretical assumptions onto the data.
 
 Adopting the empirical quantile method reduces average safety stock across all SKUs, which would result in a **~7.3% reduction in holding inventory** compared to the other evaluated models, lowering storage costs without compromising the target 95% service level agreement.
 
