@@ -13,7 +13,8 @@ I thrive on taking messy data sets, intricate forecasting models, and technical 
 [View my portfolio guide](/portfoliocreationprocess)<br>
 [View my inventory analysis safety stock project](/inventoryanalysis) <br>
 [View my transportation analysis project](/transportationanalysis)
-\
+
+
 ## Work Experience
 \
 ![Amkor Logo](/assets/img/Amkor_logo_resized.jpg)
