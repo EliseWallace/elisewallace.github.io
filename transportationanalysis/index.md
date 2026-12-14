@@ -26,7 +26,7 @@ All of this context comes together in the **3-Minute Story**, a concise spoken p
 
 To carry that 3-minute narrative into a visual presentation, the **Storyboard** follows a simple progression: set up the invoicing lag problem and big idea, show where volume and spend sit across sites, regions, and modes, dig into how long invoices take to arrive and how costs move over time, and land on what a useful forecast and working solution look like. One adjustment from feedback that really stuck with me is leaning harder into **trends over time** rather than relying mostly on static comparison bars—because the heart of this problem is timing and lag, how delay and spend shift over time has to carry a big share of the visual story.
 
-![Assignment 1 Storyboard](assets/img/Storyboard.jpeg)
+![Assignment 1 Storyboard](/assets/img/Storyboard.jpeg)
 
 Ultimately, the story defines **success** in practical, measurable terms: supply chain and finance leaders can see where invoice delays and cost swings are happening, make realistic estimates and forecasts for upcoming periods rather than flying blind, and back those numbers up with clear definitions and cleaner data habits going forward.
 
@@ -57,3 +57,4 @@ Once the context and narrative were established in Assignment 1, the project mov
 ├── notebook/      # Contains the python notebook used for exploratory and explanatory data analysis
 ├── plots/         # Contains the outputs for the visualization plots created for exploratory and explanatory data analysis
 └── powerbi/       # Contains the PowerBI dashboard which was created
+```
