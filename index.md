@@ -87,5 +87,5 @@ Biochemistry\
 ## Completed Projects
 
 [View my portfolio guide](/portfoliocreationprocess)<br>
-[View my inventory analysis safety stock project](/inventoryanalysis)
+[View my inventory analysis safety stock project](/inventoryanalysis)<br>
 [View my transportation analysis project](/transportationanalysis)
