@@ -7,6 +7,18 @@ Across multiple divisions, internal and external shipments move via global third
 
 ---
 
+## Repository Structure
+```text
+.
+├── README.md
+├── assets/        # Contains picture of preliminary storyboard, used as reference for this README file.
+├── data/          # Contains raw datasets used for notebooks and PowerBI dashboards
+├── notebook/      # Contains the python notebook used for exploratory and explanatory data analysis
+├── plots/         # Contains the outputs for the visualization plots created for exploratory and explanatory data analysis
+└── powerbi/       # Contains the PowerBI dashboard which was created
+```
+---
+
 ## Part 1: Storytelling with Data (Assignment 1)
 
 Before writing a single line of code or building a chart, we start with the concept of **storytelling with data** by turning an operation billing lag into a clear, human-centered narrative that aligns stakeholders around why the problem matters and how analytics will solve it.
@@ -48,13 +60,7 @@ Once the context and narrative were established in Assignment 1, the project mov
 
 ---
 
-## Repository Structure
-```text
-.
-├── README.md
-├── assets/        # Contains picture of preliminary storyboard, used as reference for this README file.
-├── data/          # Contains raw datasets used for notebooks and PowerBI dashboards
-├── notebook/      # Contains the python notebook used for exploratory and explanatory data analysis
-├── plots/         # Contains the outputs for the visualization plots created for exploratory and explanatory data analysis
-└── powerbi/       # Contains the PowerBI dashboard which was created
-```
+## Explore the Analysis
+* [View the Repository](https://github.com/EliseWallace/om-621-assignments)
+* [Return to Main Portfolio](../)
+
