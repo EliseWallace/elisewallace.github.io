@@ -78,6 +78,5 @@ Adopting the empirical quantile method reduces average safety stock across all S
 ---
 
 ## Explore the Analysis
-* [View Jupyter Notebook](https://github.com/EliseWallace/elisewallace.github.io/tree/main/inventoryanalysis/notebooks)
-* [View data](https://github.com/EliseWallace/elisewallace.github.io/tree/main/inventoryanalysis/data)
+* [View the Repository](https://github.com/EliseWallace/om-620-assignments)
 * [Return to Main Portfolio](../)
