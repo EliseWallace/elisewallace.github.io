@@ -12,9 +12,9 @@ Rather than applying a uniform normal distribution formula across all items, thi
 inventoryanalysis/
 ├── README.md                                  # Project overview, findings, and accomplishments (Root)
 ├── notebooks/                                 # Directory for code execution files
-│   └── safetystock_milestoneproject.ipynb     # Merged Jupyter Notebook (Assignments 1 & 2)
+│   └── safetystock_milestoneproject.ipynb     # Jupyter Notebook
 └── data/                                      # Directory for raw datasets
-├── transaction_data.csv                       # Raw operational transaction logs
+    └── transaction_data.csv                   # Raw operational transaction logs
     └── meta_data.csv                          # Schema metadata definitions
 ```
 ---
