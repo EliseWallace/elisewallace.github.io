@@ -3,4 +3,9 @@ logo: /assets/img/EW_Headshot.jpg
 description: My Portfolio
 show_downloads: true
 google_analytics:
-theme: jekyll-theme-minimal
+#theme: jekyll-theme-minimal
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
