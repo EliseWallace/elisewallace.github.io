@@ -1,6 +1,6 @@
 # Top navigation bar
 main:
-  - title: "About Elise Wallace"
+  - title: "About Me"
     url: /
   - title: "Resume"
     url: /Resume/
