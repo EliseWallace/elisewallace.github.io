@@ -1,0 +1,20 @@
+# Top navigation bar
+main:
+  - title: "About Elise Wallace"
+    url: /
+  - title: "Resume"
+    url: /Resume/
+  - title: "Projects"
+    url: /projects/
+
+
+# Sidebar menu for your Projects section (optional, replaces author bio on project pages)
+projects_nav:
+  - title: "Completed Projects"
+    children:
+      - title: "Portfolio Guide"
+        url: /projects/portfoliocreationprocess/
+      - title: "Inventory Analysis & Safety Stock"
+        url: /projects/inventoryanalysis/
+      - title: "Transportation Analysis"
+        url: /projects/transportationanalysis/
