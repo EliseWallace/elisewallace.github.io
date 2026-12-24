@@ -1,4 +1,6 @@
-# Transportation Cost Estimation and Forecasting (OM 621 End-to-End Project)
+---
+title: "Transportation Cost Estimation and Forecasting"
+---
 
 ## Project Overview
 

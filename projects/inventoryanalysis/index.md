@@ -1,4 +1,6 @@
-# Inventory Optimization & Multi-Distribution Safety Stock Modeling
+---
+title: "Inventory Optimization & Multi-Distribution Safety Stock Modeling"
+---
 
 ## Project Overview
 This repository contains the code, data, and documentation for our OM 620 supply chain analytics assignments. The project develops a data-driven framework to calculate optimal **Safety Stock (SS)** levels across inventory items. While initial exploratory analysis in Assignment 1 focused on Finished Goods (FG) under Make-to-Stock (MTS) policies, subsequent safety stock calculations in Assignment 2 generalized across all available MTS SKUs. 

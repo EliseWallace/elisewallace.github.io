@@ -3,7 +3,7 @@ main:
   - title: "About Me"
     url: /
   - title: "Resume"
-    url: /Resume/
+    url: /resume/
   - title: "Projects"
     url: /projects/
 
