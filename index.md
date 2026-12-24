@@ -6,6 +6,8 @@ author_profile: true
 
 I am a data-driven Senior Account Manager and business analytics graduate student specializing in transforming complex operational and financial data into actionable strategy while empowering teams to build technical confidence.
 
+**Technical Skills:** Python | SQL | PowerBI | R | Excel
+
 ### What Drives Me
 
 For me, business analytics is only as powerful as the decisions and people it elevates. Throughout my career managing multi-million dollar account operations and streamlining enterprise workflows, I’ve found that true impact happens at the intersection of rigorous data analysis and team enablement.
