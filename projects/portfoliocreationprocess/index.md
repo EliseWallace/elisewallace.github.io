@@ -1,4 +1,10 @@
-# Creating my e-Portfolio
+---
+title: "Creating my e-Portfolio with Minimal Theme"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
+---
+
 ## Step 1: Create your GitHub account and Install GitHub Desktop
 Before building the site, you will need to create a GitHub account and also download GitHub Desktop.
 - **Sign Up**: Register for a free account at [GitHub](https://github.com/) using your professional e-mail.

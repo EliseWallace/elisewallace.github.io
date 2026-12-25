@@ -1,4 +1,9 @@
-# Inventory Optimization & Multi-Distribution Safety Stock Modeling
+---
+title: "Inventory Optimization & Multi-Distribution Safety Stock Modeling"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
+---
 
 ## Project Overview
 This repository contains the code, data, and documentation for our OM 620 supply chain analytics assignments. The project develops a data-driven framework to calculate optimal **Safety Stock (SS)** levels across inventory items. While initial exploratory analysis in Assignment 1 focused on Finished Goods (FG) under Make-to-Stock (MTS) policies, subsequent safety stock calculations in Assignment 2 generalized across all available MTS SKUs. 
@@ -79,4 +84,4 @@ Adopting the empirical quantile method reduces average safety stock across all S
 
 ## Explore the Analysis
 * [View the Repository](https://github.com/EliseWallace/om-620-assignments)
-* [Return to Main Portfolio](../)
+* [Return to Projects](../)
