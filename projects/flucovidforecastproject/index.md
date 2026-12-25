@@ -32,12 +32,12 @@ This project estimates 2026 demand for QuidelOrtho’s Sofia **ABC test kits** (
 │   ├── covidcast-nhsn-confirmed_admissions_flu_ew-202101-to-202553.csv
 │   ├── sc-est2025-alldata6.csv
 │   └── marketshare_QO.csv
-├── notebooks/
+├── Notebook/
 │   └── covidfluforecast.ipynb
 ├── pbix/
 │   └── COVID_Flu_Dashboard.pbix
 ├── plots/        # Contains outputs needed for final presentation
-├── slides/
+├── Presentation/
 │   └── COVID & Flu Forecast Project.pptx
 └── README.md
 ```
