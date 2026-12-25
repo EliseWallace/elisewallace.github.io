@@ -1,5 +1,8 @@
 ---
 title: "Inventory Optimization & Multi-Distribution Safety Stock Modeling"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Project Overview

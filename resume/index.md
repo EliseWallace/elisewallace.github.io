@@ -6,8 +6,12 @@ author_profile: true
 header:
   overlay_image: /assets/img/resumebanner.jpeg
   overlay_filter: 0.4
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
+## Work Experience
 ![Amkor Logo](/assets/img/Amkor_logo_resized.jpg)
 ### Amkor Technology
 **Senior Account Manager**\

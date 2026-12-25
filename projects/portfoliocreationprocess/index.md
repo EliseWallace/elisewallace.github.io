@@ -1,5 +1,8 @@
 ---
 title: "Creating my e-Portfolio with Minimal Theme"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Step 1: Create your GitHub account and Install GitHub Desktop

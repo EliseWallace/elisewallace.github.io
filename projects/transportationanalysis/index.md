@@ -1,5 +1,8 @@
 ---
 title: "Transportation Cost Estimation and Forecasting"
+toc: true
+toc_label: "On this page"
+toc_sticky: true
 ---
 
 ## Project Overview
