@@ -1,4 +1,6 @@
-# Forecasting 2026 Flu & COVID-19 ABC Test Kit Demand (QuidelOrtho Sofia)
+---
+title: "Forecasting 2026 Flu & COVID-19 ABC Test Kit Demand (QuidelOrtho Sofia)"
+---
 
 **Course:** OM 621 — California State University San Marcos (MS Business Analytics)  
 
