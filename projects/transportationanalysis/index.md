@@ -64,5 +64,5 @@ Once the context and narrative were established in Assignment 1, the project mov
 
 ## Explore the Analysis
 * [View the Repository](https://github.com/EliseWallace/om-621-assignments)
-* [Return to Main Portfolio](../)
+* [Return to Projects](../)
 

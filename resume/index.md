@@ -3,6 +3,9 @@ title: "Resume"
 permalink: /resume/
 layout: single
 author_profile: true
+header:
+  overlay_image: /assets/img/resumebanner.jpeg
+  overlay_filter: 0.4
 ---
 
 ![Amkor Logo](/assets/img/Amkor_logo_resized.jpg)
